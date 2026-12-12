@@ -15,6 +15,6 @@ This folder records the significant architecture decisions of Praxis: what we ch
 
 ## Index
 
-| ADR | Title | Status |
-|-----|-------|--------|
+| ADR                                           | Title                         | Status   |
+| --------------------------------------------- | ----------------------------- | -------- |
 | [0001](0001-record-architecture-decisions.md) | Record architecture decisions | Accepted |

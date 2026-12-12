@@ -1,0 +1,30 @@
+@layer utilities {
+	.u-visually-hidden {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		margin: -1px;
+		padding: 0;
+		border: 0;
+		overflow: hidden;
+		clip-path: inset(50%);
+		white-space: nowrap;
+	}
+
+	.u-text-accent {
+		color: var(--accent);
+	}
+
+	.u-text-muted {
+		color: var(--text-muted);
+	}
+
+	.u-uppercase {
+		letter-spacing: var(--tracking-wide);
+		text-transform: uppercase;
+	}
+
+	.u-flow > * + * {
+		margin-block-start: var(--flow-space, var(--space-sm));
+	}
+}

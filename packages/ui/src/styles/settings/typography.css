@@ -1,0 +1,28 @@
+@layer settings {
+	:root {
+		/* Font families. The stacked fallbacks keep text legible if the
+		   variable fonts have not loaded yet. */
+		--font-notch: 'Stack Sans Notch Variable', 'Stack Sans Notch', sans-serif;
+		--font-head: 'Stack Sans Headline Variable', 'Stack Sans Headline', sans-serif;
+		--font-text: 'Stack Sans Text Variable', 'Stack Sans Text', sans-serif;
+
+		/* Fluid type scale */
+		--font-h1: clamp(2.75rem, 1.8rem + 4.75vw, 4.21rem);
+		--font-h2: clamp(2.25rem, 1.65rem + 3vw, 3.158rem);
+		--font-h3: clamp(1.75rem, 1.35rem + 2vw, 2.369rem);
+		--font-h4: clamp(1.4rem, 1.15rem + 1.25vw, 1.777rem);
+		--font-h5: clamp(1.2rem, 1.05rem + 0.75vw, 1.333rem);
+		--font-h6: 1.214rem;
+		--font-body: 1.067rem;
+		--font-small: 0.833rem;
+
+		--font-weight-regular: 400;
+		--font-weight-bold: 700;
+
+		--line-height-tight: 0.9;
+		--line-height-body: 1.55;
+
+		--tracking-wide: 0.08em;
+		--tracking-wider: 0.16em;
+	}
+}

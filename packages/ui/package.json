@@ -19,10 +19,19 @@
       "types": "./src/index.ts",
       "svelte": "./src/index.ts",
       "default": "./src/index.ts"
-    }
+    },
+    "./styles.css": "./src/styles/index.css",
+    "./styles/*": "./src/styles/*",
+    "./assets/*": "./src/assets/*"
   },
   "peerDependencies": {
     "svelte": "5.56.9"
+  },
+  "dependencies": {
+    "@fontsource-variable/stack-sans-headline": "^5.3.1",
+    "@fontsource-variable/stack-sans-notch": "^5.3.1",
+    "@fontsource-variable/stack-sans-text": "^5.3.1",
+    "@lucide/svelte": "^1.48.0"
   },
   "devDependencies": {
     "@praxis/eslint-config": "workspace:*",
