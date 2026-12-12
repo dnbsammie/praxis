@@ -1,5 +1,5 @@
 {
-  "$schema": "https://turborepo.dev/schema.json",
+  "$schema": "https://v2-11-14.turborepo.dev/schema.json",
   "ui": "tui",
   "globalDependencies": [
     ".gitignore",
@@ -14,8 +14,8 @@
       "inputs": ["$TURBO_DEFAULT$", ".env*"],
       "outputs": [".svelte-kit/**", ".turbo/**", ".vercel/**", "dist/**"]
     },
-    "clean":{
-      "cache":false
+    "clean": {
+      "cache": false
     },
     "check-types": {
       "dependsOn": ["build", "^check-types"]

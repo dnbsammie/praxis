@@ -1,0 +1,119 @@
+@layer elements {
+	html {
+		height: -webkit-fill-available;
+		scroll-behavior: smooth;
+		overscroll-behavior: none;
+	}
+
+	body {
+		font-family: var(--font-text);
+		font-optical-sizing: auto;
+		font-size: var(--font-body);
+		font-style: normal;
+		font-variation-settings: 'wdth' 100;
+		font-weight: var(--font-weight-regular);
+		line-height: var(--line-height-body);
+		background-color: var(--background);
+		color: var(--text-primary);
+	}
+
+	::selection {
+		background: var(--selection-background);
+		color: var(--selection-foreground);
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		font-family: var(--font-head);
+		font-weight: var(--font-weight-bold);
+		line-height: var(--line-height-tight);
+		text-wrap: balance;
+	}
+
+	h1 {
+		font-family: var(--font-notch);
+		font-size: var(--font-h1);
+	}
+
+	h2 {
+		font-size: var(--font-h2);
+	}
+
+	h3 {
+		font-size: var(--font-h3);
+	}
+
+	h4 {
+		font-size: var(--font-h4);
+	}
+
+	h5 {
+		font-size: var(--font-h5);
+	}
+
+	h6 {
+		font-size: var(--font-h6);
+	}
+
+	p,
+	li {
+		font-size: var(--font-h6);
+	}
+
+	label,
+	figcaption,
+	small {
+		font-size: var(--font-small);
+	}
+
+	a {
+		color: inherit;
+		font-family: var(--font-text);
+		font-size: var(--font-h6);
+		text-decoration: none;
+		transition: color var(--duration-base) var(--ease-in-out);
+	}
+
+	a:hover {
+		color: var(--accent);
+	}
+
+	img {
+		max-width: 100%;
+		height: auto;
+		object-fit: cover;
+	}
+
+	ul {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-xs);
+		list-style: none;
+	}
+
+	li {
+		list-style-type: none;
+	}
+
+	button {
+		background: none;
+		border: 0;
+		color: inherit;
+		cursor: pointer;
+	}
+
+	:focus-visible {
+		outline: 2px solid var(--accent);
+		outline-offset: 3px;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		html {
+			scroll-behavior: auto;
+		}
+	}
+}

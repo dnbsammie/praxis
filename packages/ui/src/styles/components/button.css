@@ -1,0 +1,77 @@
+@layer components {
+	.c-button {
+		--button-background: transparent;
+		--button-border: var(--accent);
+		--button-foreground: var(--accent);
+
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 2.75rem;
+		padding: var(--space-xs) var(--space-lg);
+		border: 1px solid var(--button-border);
+		border-radius: var(--radius-xs);
+		background: var(--button-background);
+		color: var(--button-foreground);
+		font-family: var(--font-notch);
+		font-size: var(--font-small);
+		font-weight: var(--font-weight-bold);
+		letter-spacing: var(--tracking-wide);
+		line-height: 1;
+		text-decoration: none;
+		text-transform: uppercase;
+		white-space: nowrap;
+		transition:
+			background-color var(--duration-base) var(--ease-in-out),
+			border-color var(--duration-base) var(--ease-in-out),
+			color var(--duration-base) var(--ease-in-out),
+			transform var(--duration-fast) var(--ease-out);
+	}
+
+	.c-button:hover {
+		--button-background: var(--accent);
+		--button-foreground: var(--accent-foreground);
+		color: var(--button-foreground);
+		background: var(--button-background);
+	}
+
+	.c-button:active {
+		transform: translateY(1px);
+	}
+
+	.c-button--solid {
+		--button-background: var(--accent);
+		--button-border: var(--accent);
+		--button-foreground: var(--accent-foreground);
+	}
+
+	.c-button--solid:hover {
+		--button-background: var(--tone-t06);
+		--button-border: var(--tone-t06);
+	}
+
+	.c-button--ghost {
+		--button-border: transparent;
+		--button-foreground: var(--text-secondary);
+	}
+
+	.c-button--ghost:hover {
+		--button-background: var(--surface-2);
+		--button-foreground: var(--text-primary);
+	}
+
+	.c-button--sm {
+		min-height: 2.25rem;
+		padding: var(--space-xxs) var(--space-sm);
+	}
+
+	.c-button--lg {
+		min-height: 3.25rem;
+		padding: var(--space-sm) var(--space-xl);
+	}
+
+	.c-button:disabled {
+		opacity: 0.45;
+		pointer-events: none;
+	}
+}

@@ -1,0 +1,9 @@
+@layer tools {
+	/* Percentage used by the footer reveal. Registering it keeps the value
+	   animatable and gives the browser a valid fallback when JS is off. */
+	@property --footer-shift {
+		syntax: '<percentage>';
+		inherits: false;
+		initial-value: -35%;
+	}
+}

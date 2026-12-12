@@ -1,0 +1,78 @@
+@layer settings {
+	/* Dark is the default so the UI remains usable before a theme or mode is
+	   selected. Themes are opted into with data-theme/data-mode on <html>. */
+	:root,
+	[data-theme='default'][data-mode='dark'] {
+		color-scheme: dark;
+		--background: var(--tone-t00);
+		--foreground: var(--tone-t01);
+		--text-primary: hsl(180, 32%, 93%);
+		--text-secondary: hsl(180, 32%, 81%);
+		--text-muted: hsl(180, 20%, 60%);
+		--symbols: hsl(182, 30%, 65%);
+		--border: hsl(180, 20%, 12%);
+		--border-strong: var(--tone-t08);
+		--surface: hsl(180, 30%, 8%);
+		--surface-2: hsl(180, 30%, 12%);
+		--primary: hsl(182, 48%, 70%);
+		--primary-foreground: hsl(180, 38%, 6%);
+		--secondary: hsl(182, 54%, 33%);
+		--secondary-foreground: hsl(180, 32%, 93%);
+		--accent: var(--tone-t05);
+		--accent-foreground: var(--tone-t00);
+		--destructive: hsl(0, 62%, 55%);
+		--warning: hsl(38, 92%, 58%);
+		--success: hsl(142, 60%, 45%);
+		--grid-line: hsl(193, 10%, 15%);
+		--selection-background: var(--tone-t04);
+		--selection-foreground: var(--tone-t00);
+		--header-background: color-mix(in srgb, var(--background) 82%, transparent);
+		--panel-background: color-mix(in srgb, var(--surface) 45%, transparent);
+		--phase-1: hsl(174, 70%, 48%);
+		--phase-2: hsl(193, 90%, 62%);
+		--phase-3: hsl(217, 90%, 68%);
+		--phase-4: hsl(263, 85%, 72%);
+		--phase-5: hsl(326, 80%, 68%);
+		--node-language: hsl(193, 88%, 62%);
+		--node-tool: hsl(158, 65%, 52%);
+		--node-concept: hsl(43, 95%, 62%);
+		--node-project: hsl(285, 75%, 72%);
+	}
+
+	[data-theme='default'][data-mode='light'] {
+		color-scheme: light;
+		--background: hsl(180, 30%, 98%);
+		--foreground: hsl(180, 25%, 94%);
+		--text-primary: hsl(180, 30%, 10%);
+		--text-secondary: hsl(180, 20%, 28%);
+		--text-muted: hsl(180, 15%, 45%);
+		--symbols: hsl(182, 25%, 40%);
+		--border: hsl(180, 20%, 85%);
+		--border-strong: color-mix(in srgb, hsl(182, 60%, 40%) 40%, transparent);
+		--surface: hsl(180, 25%, 96%);
+		--surface-2: hsl(180, 25%, 92%);
+		--primary: hsl(182, 60%, 40%);
+		--primary-foreground: hsl(0, 0%, 100%);
+		--secondary: hsl(182, 40%, 75%);
+		--secondary-foreground: hsl(180, 30%, 10%);
+		--accent: hsl(182, 70%, 45%);
+		--accent-foreground: hsl(0, 0%, 100%);
+		--destructive: hsl(0, 65%, 50%);
+		--warning: hsl(38, 95%, 50%);
+		--success: hsl(142, 55%, 40%);
+		--grid-line: hsl(180, 20%, 88%);
+		--selection-background: hsl(182, 70%, 45%);
+		--selection-foreground: hsl(0, 0%, 100%);
+		--header-background: color-mix(in srgb, var(--background) 82%, transparent);
+		--panel-background: color-mix(in srgb, var(--surface) 70%, transparent);
+		--phase-1: hsl(174, 72%, 30%);
+		--phase-2: hsl(193, 85%, 36%);
+		--phase-3: hsl(217, 75%, 46%);
+		--phase-4: hsl(263, 60%, 52%);
+		--phase-5: hsl(326, 62%, 48%);
+		--node-language: hsl(193, 85%, 32%);
+		--node-tool: hsl(158, 75%, 28%);
+		--node-concept: hsl(36, 88%, 32%);
+		--node-project: hsl(285, 65%, 42%);
+	}
+}

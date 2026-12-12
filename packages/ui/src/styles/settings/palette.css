@@ -1,0 +1,16 @@
+@layer settings {
+	:root {
+		/* Brand tone scale */
+		--tone-t10: hsl(193, 100%, 95%);
+		--tone-t09: hsl(193, 100%, 90%);
+		--tone-t08: hsl(193, 100%, 80%);
+		--tone-t07: hsl(193, 100%, 70%);
+		--tone-t06: hsl(193, 100%, 60%);
+		--tone-t05: hsl(193, 100%, 50%);
+		--tone-t04: hsl(193, 100%, 40%);
+		--tone-t03: hsl(193, 100%, 30%);
+		--tone-t02: hsl(193, 100%, 20%);
+		--tone-t01: hsl(193, 100%, 10%);
+		--tone-t00: hsl(193, 10%, 5%);
+	}
+}

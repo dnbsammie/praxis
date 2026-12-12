@@ -1,0 +1,101 @@
+@layer components {
+	.c-hero {
+		align-items: stretch;
+		padding-block: var(--header-height) var(--space-sm);
+	}
+
+	.c-hero__inner {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-sm);
+		min-height: calc(100svh - var(--header-height) - var(--space-sm));
+	}
+
+	.c-hero__content {
+		flex: 2;
+		justify-content: center;
+	}
+
+	.c-hero__mark {
+		flex: 1;
+		align-items: center;
+		justify-content: center;
+		gap: var(--space-xxs);
+		overflow: hidden;
+	}
+
+	.c-hero__eyebrow {
+		color: var(--accent);
+		font-family: var(--font-notch);
+		font-size: var(--font-small);
+		letter-spacing: var(--tracking-wider);
+		text-transform: uppercase;
+	}
+
+	.c-hero__title-accent {
+		display: block;
+		margin-block-start: var(--space-xxs);
+		color: var(--accent);
+		font-family: var(--font-head);
+		font-size: var(--font-h3);
+		line-height: var(--line-height-tight);
+	}
+
+	.c-hero__description {
+		max-width: 52ch;
+		color: var(--text-secondary);
+	}
+
+	.c-hero__actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-xs);
+		margin-block-start: var(--space-xs);
+	}
+
+	.c-hero__letter {
+		color: var(--tone-t09);
+		font-family: var(--font-notch);
+		font-size: clamp(1.75rem, 4vw, 3rem);
+		font-weight: 900;
+		line-height: var(--line-height-tight);
+		text-transform: uppercase;
+		animation: shadow-dance 5s infinite;
+	}
+
+	@supports (-webkit-text-stroke: 1px black) {
+		.c-hero__letter {
+			color: transparent;
+			-webkit-text-fill-color: transparent;
+			-webkit-text-stroke: 1px color-mix(in srgb, var(--tone-t09) 50%, transparent);
+		}
+	}
+
+	@keyframes shadow-dance {
+		0%,
+		100% {
+			text-shadow:
+				5px 5px 0 var(--tone-t09),
+				10px 10px 0 var(--tone-t05);
+		}
+
+		50% {
+			text-shadow:
+				-5px -5px 0 var(--tone-t05),
+				-10px -10px 0 var(--tone-t09);
+		}
+	}
+
+	@media (min-width: 768px) {
+		.c-hero__inner {
+			flex-direction: row;
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.c-hero__letter {
+			animation: none;
+			text-shadow: none;
+		}
+	}
+}

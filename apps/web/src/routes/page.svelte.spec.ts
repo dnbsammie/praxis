@@ -4,17 +4,28 @@ import { page } from 'vitest/browser';
 import { render } from 'vitest-browser-svelte';
 
 describe('+page.svelte', () => {
-	it('renders the page title', async () => {
+	it('renders the landing hero', async () => {
 		await render(Page);
 
-		await expect.element(page.getByText('Web')).toBeInTheDocument();
+		await expect
+			.element(page.getByRole('heading', { level: 1, name: /Master Programming/ }))
+			.toBeInTheDocument();
 	});
 
-	it('renders CounterView from @repo/ui', async () => {
+	it('renders the primary navigation and calls to action', async () => {
 		await render(Page);
 
-		await expect.element(page.getByText('Current count: 0')).toBeInTheDocument();
-		await expect.element(page.getByRole('button', { name: '+' })).toBeInTheDocument();
-		await expect.element(page.getByRole('button', { name: '-' })).toBeInTheDocument();
+		await expect.element(page.getByRole('navigation', { name: 'Primary' })).toBeInTheDocument();
+		await expect.element(page.getByRole('link', { name: /GET_STARTED/ })).toBeInTheDocument();
+		await expect.element(page.getByRole('link', { name: /READ_DOCS/ })).toBeInTheDocument();
+	});
+
+	it('renders the footer call to action', async () => {
+		await render(Page);
+
+		await expect
+			.element(page.getByRole('heading', { level: 2, name: /Ready to Start Learning/ }))
+			.toBeInTheDocument();
+		await expect.element(page.getByRole('link', { name: 'GitHub' })).toBeInTheDocument();
 	});
 });
